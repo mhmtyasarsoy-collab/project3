@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobiliX Pro | Mehmet Global</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0a0a0a; color: #fff; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .panel { background: #151515; padding: 40px; border-radius: 20px; border: 2px solid #27ae60; text-align: center; box-shadow: 0 0 50px rgba(39,174,96,0.2); max-width: 400px; }
+        h1 { color: #27ae60; font-size: 32px; margin-bottom: 10px; }
+        p { color: #aaa; margin-bottom: 30px; line-height: 1.6; }
+        .main-btn { background: #27ae60; color: white; padding: 18px 35px; border: none; border-radius: 12px; font-size: 20px; font-weight: bold; cursor: pointer; transition: 0.3s; width: 100%; box-shadow: 0 10px 20px rgba(39,174,96,0.3); }
+        .main-btn:hover { background: #2ecc71; transform: translateY(-3px); }
+        .status { margin-top: 20px; font-family: monospace; color: #555; font-size: 13px; }
+    </style>
+</head>
+<body>
+
+    <div class="panel">
+        <h1>MobiliX Pro v5.0</h1>
+        <p>Global Mobilya Yönetim Sistemi ve AI Tasarım Modülü Şimdi Aktif.</p>
+        
+        <button class="main-btn" onclick="activate()">SİSTEMİ BAŞLAT</button>
+        
+        <div id="log" class="status">Sinyal bekleniyor...</div>
+    </div>
+
+    <script>
+        function activate() {
+            const log = document.getElementById('log');
+            log.style.color = "#27ae60";
+            log.innerText = "SİSTEM ÇALIŞIYOR: Mehmet Admin Yetkisi Onaylandı. Global Kurlar Bağlandı.";
+            alert("🚀 MobiliX Pro Başlatıldı!\n\nSistem artık internet üzerinden emirlerinizi bekliyor.");
+        }
+    </script>
+</body>
+</html>
